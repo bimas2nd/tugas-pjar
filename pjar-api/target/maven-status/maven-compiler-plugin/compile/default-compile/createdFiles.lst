@@ -14,6 +14,7 @@ com\biams\pjar\user\User$UserBuilder.class
 com\biams\pjar\PjarApplication.class
 com\biams\pjar\security\JwtTokenProvider.class
 com\biams\pjar\user\User.class
+com\biams\pjar\file\FileController.class
 com\biams\pjar\config\WebSocketConfig.class
 com\biams\pjar\file\FileUploadResponse.class
 com\biams\pjar\presence\UserPresence.class

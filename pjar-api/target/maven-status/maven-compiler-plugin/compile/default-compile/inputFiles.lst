@@ -13,6 +13,7 @@ C:\Bimas\Tugas_Pjar\pjar-api\src\main\java\com\biams\pjar\chat\ConversationParti
 C:\Bimas\Tugas_Pjar\pjar-api\src\main\java\com\biams\pjar\config\CorsConfig.java
 C:\Bimas\Tugas_Pjar\pjar-api\src\main\java\com\biams\pjar\config\HealthController.java
 C:\Bimas\Tugas_Pjar\pjar-api\src\main\java\com\biams\pjar\config\SecurityConfig.java
+C:\Bimas\Tugas_Pjar\pjar-api\src\main\java\com\biams\pjar\config\SpaFallbackFilter.java
 C:\Bimas\Tugas_Pjar\pjar-api\src\main\java\com\biams\pjar\config\WebMvcConfig.java
 C:\Bimas\Tugas_Pjar\pjar-api\src\main\java\com\biams\pjar\config\WebSocketConfig.java
 C:\Bimas\Tugas_Pjar\pjar-api\src\main\java\com\biams\pjar\email\EmailService.java

@@ -25,7 +25,7 @@ export function useWebSocket(onNotification: (notif: NotificationPayload) => voi
     const sanitizedEmail = user.email.replace(/[^a-zA-Z0-9]/g, '_');
 
     const client = new Client({
-      brokerURL: `ws://${window.location.host}/ws`,
+      brokerURL: `${window.location.protocol === 'https:' ? 'wss' : 'ws'}://${window.location.host}/ws`,
       connectHeaders: {
         Authorization: `Bearer ${token}`,
       },
